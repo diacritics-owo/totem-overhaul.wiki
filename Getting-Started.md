@@ -15,3 +15,7 @@ If it is unable to activate the jewel, it will drop it and die.
 ## Loot
 
 This mod does not currently provide any jewels in loot, but it is possible.
+
+## Crafting Totems
+
+An empty totem, obtained from cleric villagers, can be combined with a jewel in a crafting grid to create a useable totem.
