@@ -6,7 +6,7 @@ This mod overhauls the totem of undying system to be based around jewels. Jewels
 
 ## Evokers
 
-Evokers initially have gray jewels in their foreheads, which turn into other jewels based on conditions (see [TODO] for more info). Killing an evoker with a gray jewel will drop nothing (except for some experience and maybe an emerald).
+Evokers initially have gray jewels in their foreheads, which turn into other jewels based on conditions (see [Items](items) for more info). Killing an evoker with a gray jewel will drop nothing (except for some experience and maybe an emerald).
 
 Upon attempting to kill an evoker, if it is able to activate the jewel, it will use it similarly to a totem and drop it. That evoker can no longer have a jewel, and killing it will not drop anything special.
 
