@@ -11,6 +11,7 @@
 ## Void Jewel
 
 - Obtained in end city chests
+- Will only save you from the void
 - Grants slow falling, regeneration 2, and absorption 2
 - Teleports you to y = 300 (configurable) after falling in the void
 
