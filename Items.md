@@ -12,10 +12,10 @@
 
 - Obtained in end city chests
 - Grants slow falling, regeneration 2, and absorption 2
-- Teleports you to y = 300 after falling in the void
+- Teleports you to y = 300 (configurable) after falling in the void
 
 ## Chorus Jewel
 
 - Obtained in end city chests
 - Grants regeneration 2, absorption 2, and fire resistance 1
-- Teleports you as a chorus fruit would
+- Teleports you as a chorus fruit would (radius configurable)
