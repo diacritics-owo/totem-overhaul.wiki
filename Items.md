@@ -1,3 +1,5 @@
+All effects for jewels added by Totem Overhaul are configurable via Mod Menu or the config file (`config/totem-overhaul/config.toml`).
+
 ## Blood Jewel
 
 - Obtained by killing an evoker after it kills a villager or wandering trader
