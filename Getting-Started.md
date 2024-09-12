@@ -1,6 +1,6 @@
 ## About
 
-This mod overhauls the totem of undying system to be based around jewels. Jewels can be obtained in two ways: killing evokers and loot in structures. They can be inserted into totems, which are now obtainable for 8–11 emeralds (excluding discounts) only from expert-level cleric villagers, to modify under what conditions the totem activates and the effects given by it.
+This mod overhauls the totem of undying system to be based around jewels. Jewels can be obtained in two ways: killing evokers and loot in structures. They can be inserted into totems to modify under what conditions the totem activates and the effects given by it. Empty totems are now obtainable for 8–11 emeralds (excluding discounts) only from expert-level cleric villagers
 
 **Important note:** totems will not function *at all* without a jewel.
 
